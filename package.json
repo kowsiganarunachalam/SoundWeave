@@ -1,0 +1,14 @@
+{
+  "name": "phone-orchestra",
+  "version": "0.2.0",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "concurrently -n web,server -c blue,green \"npm:dev:web\" \"npm:dev:server\"",
+    "dev:web": "npm run dev --workspace @phone-orchestra/web",
+    "dev:server": "npm run dev --workspace @phone-orchestra/server",
+    "build": "npm run build --workspace @phone-orchestra/shared && npm run build --workspace @phone-orchestra/server && npm run build --workspace @phone-orchestra/web",
+    "typecheck": "npm run typecheck --workspace @phone-orchestra/shared && npm run typecheck --workspace @phone-orchestra/server && npm run typecheck --workspace @phone-orchestra/web"
+  },
+  "devDependencies": { "concurrently": "^9.1.2", "typescript": "^5.8.3" }
+}

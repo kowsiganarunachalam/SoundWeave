@@ -1,0 +1,14 @@
+{
+  "name": "@phone-orchestra/web", "version": "0.2.0", "private": true,
+  "scripts": { "dev": "next dev -H 0.0.0.0", "build": "next build", "start": "next start", "typecheck": "tsc --noEmit" },
+  "dependencies": {
+    "@phone-orchestra/shared": "0.2.0",
+    "next": "^15.3.2", "qrcode.react": "^4.2.0",
+    "react": "^19.0.0", "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.4", "@types/node": "^22.15.3",
+    "@types/react": "^19.0.10", "@types/react-dom": "^19.0.4",
+    "tailwindcss": "^4.1.4"
+  }
+}
